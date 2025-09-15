@@ -1,0 +1,11 @@
+{
+  "name": "kinde-cypress",
+  "private": true,
+  "devDependencies": {
+    "cypress": "^15.2.0"
+  },
+  "scripts": {
+    "cy:open": "cypress open --browser chrome",
+    "cy:run": "cypress run --browser chrome"
+  }
+}
